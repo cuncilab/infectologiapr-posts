@@ -1,0 +1,19 @@
+{
+ "posts": [
+  {
+   "id": "bienvenidos",
+   "date": "2026-12-13",
+   "image": "img/logo.jpg",
+   "es": {
+    "title": "Bienvenidos: ¿qué hace una infectóloga en el hospital?",
+    "summary": "Primera publicación del blog: qué hace una infectóloga en el hospital y un consejo sobre los antibióticos.",
+    "body": "<p>¡Bienvenidos a Infectología PR! Cada semana compartiré aquí información clara sobre las infecciones: cómo prevenirlas, cómo reconocerlas y qué esperar cuando un ser querido está en el hospital.</p><h3>¿Qué hace una infectóloga en el hospital?</h3><p>Cuando un paciente hospitalizado tiene una infección complicada, su médico puede pedir una consulta de infectología. Mi trabajo es ayudar al equipo a identificar qué microbio causa la infección, escoger el antibiótico correcto, decidir por cuánto tiempo darlo y planificar el tratamiento al salir del hospital.</p><h3>Un consejo para esta semana</h3><p>Los antibióticos no funcionan contra los virus, como los del catarro común. Úselos solo cuando su médico los indique y tómelos tal como se los recetaron.</p><p><em>Esta publicación es educativa y no sustituye la evaluación de su médico.</em></p>"
+   },
+   "en": {
+    "title": "Welcome: what does an infectious diseases doctor do in the hospital?",
+    "summary": "First blog post: what an infectious diseases doctor does in the hospital, and a tip about antibiotics.",
+    "body": "<p>Welcome to Infectología PR! Every week I will share clear information about infections here: how to prevent them, how to recognize them, and what to expect when someone you love is in the hospital.</p><h3>What does an infectious diseases doctor do in the hospital?</h3><p>When a hospitalized patient has a complicated infection, their doctor can request an infectious diseases consultation. My job is to help the team identify which germ is causing the infection, choose the right antibiotic, decide how long to give it, and plan treatment after the patient goes home.</p><h3>A tip for this week</h3><p>Antibiotics do not work against viruses, such as those that cause the common cold. Use them only when your doctor prescribes them, and take them exactly as prescribed.</p><p><em>This post is for education and does not replace your doctor's evaluation.</em></p>"
+   }
+  }
+ ]
+}
