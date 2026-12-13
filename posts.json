@@ -3,7 +3,7 @@
   {
    "id": "lavado-de-manos",
    "date": "2026-12-14",
-   "image": "img/logo.jpg",
+   "image": "img/lavado-de-manos.svg",
    "es": {
     "title": "Lávese las manos: la medida más sencilla contra las infecciones",
     "summary": "Por qué lavarse las manos sigue siendo una de las mejores formas de prevenir infecciones, y cómo hacerlo bien.",
@@ -18,7 +18,7 @@
   {
    "id": "bienvenidos",
    "date": "2026-12-13",
-   "image": "img/logo.jpg",
+   "image": "img/bienvenidos.svg",
    "es": {
     "title": "Bienvenidos: ¿qué hace una infectóloga en el hospital?",
     "summary": "Primera publicación del blog: qué hace una infectóloga en el hospital y un consejo sobre los antibióticos.",
