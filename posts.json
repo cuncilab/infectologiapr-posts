@@ -1,6 +1,21 @@
 {
  "posts": [
   {
+   "id": "lavado-de-manos",
+   "date": "2026-12-14",
+   "image": "img/logo.jpg",
+   "es": {
+    "title": "Lávese las manos: la medida más sencilla contra las infecciones",
+    "summary": "Por qué lavarse las manos sigue siendo una de las mejores formas de prevenir infecciones, y cómo hacerlo bien.",
+    "body": "<p>Muchas infecciones comunes, como el catarro, la influenza y las diarreas, pasan de una persona a otra a través de las manos. Lavarlas bien es una de las formas más sencillas de protegerse y de proteger a su familia.</p><h3>Cómo hacerlo bien</h3><p>Mójese las manos, use jabón y frote palmas, dorsos, entre los dedos y debajo de las uñas por al menos 20 segundos. Enjuague y séquese con una toalla limpia. Si no tiene agua y jabón a mano, use un desinfectante con al menos 60% de alcohol.</p><h3>Cuándo lavarse las manos</h3><p>Antes de comer o preparar alimentos, después de ir al baño, después de toser o estornudar, y antes y después de visitar a un ser querido en el hospital.</p><p><em>Esta publicación es educativa y no sustituye la evaluación de su médico.</em></p>"
+   },
+   "en": {
+    "title": "Wash your hands: the simplest way to prevent infections",
+    "summary": "Why handwashing is still one of the best ways to prevent infections, and how to do it right.",
+    "body": "<p>Many common infections, like colds, the flu and diarrhea, spread from person to person through our hands. Washing them well is one of the simplest ways to protect yourself and your family.</p><h3>How to do it right</h3><p>Wet your hands, use soap, and scrub your palms, the backs of your hands, between your fingers and under your nails for at least 20 seconds. Rinse and dry with a clean towel. If soap and water are not available, use a hand sanitizer with at least 60% alcohol.</p><h3>When to wash your hands</h3><p>Before eating or preparing food, after using the bathroom, after coughing or sneezing, and before and after visiting a loved one in the hospital.</p><p><em>This post is for education and does not replace your doctor's evaluation.</em></p>"
+   }
+  },
+  {
    "id": "bienvenidos",
    "date": "2026-12-13",
    "image": "img/logo.jpg",
